@@ -1,0 +1,13 @@
+/* vehicle-tracker-app/src/index.css */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* * Optional: Add a simple reset for the root container. 
+* This ensures the map fills the full screen.
+*/
+#root {
+  height: 100%;
+  width: 100%;
+}
